@@ -1,0 +1,20 @@
+{
+  "VM-SPEC-6229F8": {
+    "carId": "ferrari-296-gtb",
+    "colorName": "Giallo Modena",
+    "colorHex": "#f8d308",
+    "selectedAero": "Carbon Fiber Active Aerofoil Pack",
+    "wheels": "Monoblock Forged Magnesium Gold Rims",
+    "specCode": "VM-SPEC-6229F8",
+    "createdAt": "2026-11-28T10:05:32.990Z"
+  },
+  "VM-SPEC-E3FD4A": {
+    "carId": "ferrari-296-gtb",
+    "colorName": "Giallo Modena",
+    "colorHex": "#f8d308",
+    "selectedAero": "Carbon Fiber Active Aerofoil Pack",
+    "wheels": "Monoblock Forged Magnesium Gold Rims",
+    "specCode": "VM-SPEC-E3FD4A",
+    "createdAt": "2026-11-28T10:17:00.501Z"
+  }
+}

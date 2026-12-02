@@ -1,0 +1,17 @@
+{
+  "name": "velocity-motors-backend",
+  "version": "1.0.0",
+  "description": "Velocity Motors Atelier - RESTful Backend API & Telemetry Engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test_api.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "author": "Velocity Motors Atelier",
+  "license": "UNLICENSED"
+}

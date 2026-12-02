@@ -1,0 +1,56 @@
+[
+  {
+    "id": "INQ-5141",
+    "type": "Trade-In Appraisal",
+    "clientName": "Gautam Singhal",
+    "clientEmail": "gautam@techventure.in",
+    "clientPhone": "Confidential",
+    "currentVehicle": "2023 McLaren GT",
+    "mileage": "N/A",
+    "targetCarId": "ferrari-296-gtb",
+    "targetCarName": "",
+    "notes": "Desiring to upgrade to Assetto Fiorano hybrid.",
+    "status": "Pending Atelier Review",
+    "createdAt": "2026-11-28T10:17:00.495Z"
+  },
+  {
+    "id": "INQ-7121",
+    "type": "Trade-In Appraisal",
+    "clientName": "Gautam Singhal",
+    "clientEmail": "gautam@techventure.in",
+    "clientPhone": "Confidential",
+    "currentVehicle": "2023 McLaren GT",
+    "mileage": "N/A",
+    "targetCarId": "ferrari-296-gtb",
+    "targetCarName": "",
+    "notes": "Desiring to upgrade to Assetto Fiorano hybrid.",
+    "status": "Pending Atelier Review",
+    "createdAt": "2026-11-28T10:05:32.988Z"
+  },
+  {
+    "id": "INQ-7801",
+    "type": "Trade-In Appraisal",
+    "clientName": "Vikramaditya Singhania",
+    "clientEmail": "v.singhania@indocapital.in",
+    "clientPhone": "+91 98200 12345",
+    "currentVehicle": "2022 Porsche 911 GT3 (992.1 Touring)",
+    "mileage": "3,800 km",
+    "targetCarId": "porsche-911-gt3-rs",
+    "notes": "Seeking trade-in valuation against the Weissach allocation.",
+    "status": "In Review by Chief Valuer",
+    "createdAt": "2026-11-27T22:05:23.137Z"
+  },
+  {
+    "id": "INQ-7802",
+    "type": "Bespoke Commission",
+    "clientName": "Elena Rostova",
+    "clientEmail": "e.rostova@genevafamilyoffice.ch",
+    "clientPhone": "+41 22 700 8920",
+    "currentVehicle": "None",
+    "mileage": "N/A",
+    "targetCarId": "rolls-royce-spectre",
+    "notes": "Requesting Starlight Headliner custom constellation and Mandarin leather piping.",
+    "status": "Allocated to Atelier Liaison",
+    "createdAt": "2026-11-28T05:05:23.137Z"
+  }
+]
