@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const cors = require('cors');
 const express = require('express');
+const env = require('./config/env');
 
 const systemRoutes = require('./routes/system');
 const carsRoutes = require('./routes/cars');
@@ -12,10 +13,20 @@ const financingRoutes = require('./routes/financing');
 
 const app = express();
 
+function resolveCorsOrigin() {
+  const raw = env.CORS_ORIGIN;
+  if (!raw || raw === '*') return true;
+  const origins = raw
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
+  return origins.length > 0 ? origins : true;
+}
+
 // Security & CORS middleware
 app.use(
   cors({
-    origin: process.env.CORS_ORIGIN || true,
+    origin: resolveCorsOrigin(),
     credentials: true,
   })
 );

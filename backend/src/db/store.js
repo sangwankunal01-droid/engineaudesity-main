@@ -1,7 +1,11 @@
 const fs = require('fs');
 const path = require('path');
+const env = require('../config/env');
 
-const DATA_DIR = path.join(__dirname, '..', '..', 'data');
+const BACKEND_ROOT = path.join(__dirname, '..', '..');
+const DATA_DIR = path.isAbsolute(env.DATA_DIR)
+  ? env.DATA_DIR
+  : path.resolve(BACKEND_ROOT, env.DATA_DIR);
 
 const FILES = {
   cars: path.join(DATA_DIR, 'cars.json'),

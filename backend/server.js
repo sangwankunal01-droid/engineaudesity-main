@@ -1,6 +1,7 @@
+const env = require('./src/config/env');
 const app = require('./src/app');
 
-const PORT = process.env.PORT || 3000;
+const PORT = env.PORT;
 
 const server = app.listen(PORT, () => {
   console.log('=======================================================');

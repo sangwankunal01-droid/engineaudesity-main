@@ -1,4 +1,5 @@
 const express = require('express');
+const env = require('../config/env');
 const db = require('../db/store');
 
 const router = express.Router();
@@ -8,7 +9,8 @@ const SERVER_BOOT_TIME = Date.now();
 router.get('/health', (req, res) => {
   res.json({
     status: 'online',
-    version: 'v1.0',
+    version: env.API_VERSION,
+    environment: env.NODE_ENV,
     service: 'Velocity Motors Atelier API',
     uptimeSeconds: Math.round((Date.now() - SERVER_BOOT_TIME) / 1000),
     timestamp: new Date().toISOString(),
