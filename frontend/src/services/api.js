@@ -12,6 +12,10 @@ async function apiRequest(endpoint, options = {}) {
     const errData = await res.json().catch(() => ({}));
     throw new Error(errData.error || `HTTP error ${res.status}`);
   }
+  const contentType = res.headers.get('content-type') || '';
+  if (!contentType.includes('application/json')) {
+    throw new Error('Backend API returned non-JSON response');
+  }
   return res.json();
 }
 
